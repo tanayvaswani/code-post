@@ -1,12 +1,20 @@
 import { UserButton } from "@clerk/nextjs";
 
-const HomePage = () => {
+import prismadb from "@/lib/prismadb";
+
+const HomePage = async () => {
   // Fetch posts here and keep showing them accordingly
+
+  const posts = await prismadb.post.findMany({});
 
   return (
     <div>
       <UserButton />
-      Home Page OR Feed to display
+
+      {posts.map((post, index) => (
+        // TODO: Put post card here
+        <div key={index}>{post.content}</div>
+      ))}
     </div>
   );
 };
