@@ -1,15 +1,16 @@
+import {
+  ClerkProvider,
+  SignedIn,
+  SignedOut,
+  SignIn,
+  SignInButton,
+  UserButton,
+} from "@clerk/nextjs";
 import type { Metadata } from "next";
 import { Inter as FontSans } from "next/font/google";
 
 import "./globals.css";
 import { cn } from "@/lib/utils";
-import {
-  ClerkProvider,
-  SignInButton,
-  SignedIn,
-  SignedOut,
-  UserButton,
-} from "@clerk/nextjs";
 
 const fontSans = FontSans({
   subsets: ["latin"],
@@ -29,16 +30,15 @@ export default function RootLayout({
   return (
     <ClerkProvider>
       <html lang="en">
-        <body className={cn("font-sans antialiased", fontSans.className)}>
+        <body className={cn("", fontSans.className)}>
           <SignedOut>
             <SignInButton />
           </SignedOut>
 
           <SignedIn>
             <UserButton />
+            {children}
           </SignedIn>
-
-          {children}
         </body>
       </html>
     </ClerkProvider>
