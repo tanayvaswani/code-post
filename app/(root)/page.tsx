@@ -1,7 +1,7 @@
 const HomePage = () => {
   return (
     <div>
-      Hello World
+      Home Page OR Feed to display
     </div>
    );
 }
