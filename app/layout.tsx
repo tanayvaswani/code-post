@@ -31,7 +31,9 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-            {children}
+            {/* <Navbar /> */}
+            <div>{children}</div>
+            {/* <Footer /> */}
           </ThemeProvider>
         </body>
       </html>
