@@ -38,11 +38,11 @@ const SidebarItem = ({ icon: Icon, label, href }: SidebarItemProps) => {
         type="button"
         onClick={onClick}
         className={cn(
-          "flex items-center gap-x-1 pl-2 text-zinc-400 text-sm font-[500] transition-all hover:text-zinc-300 hover:bg-zinc-500/20 rounded-md h-full",
+          "flex items-center justify-center gap-x-1 pl-2 text-zinc-400 text-sm font-[500] transition-all hover:text-zinc-200 hover:bg-zinc-600/20 rounded-full h-full",
           isActive && "text-primary hover:text-primary text-blue-400"
         )}
       >
-        <div className="flex items-center gap-x-2 py-4 px-3">
+        <div className="flex items-center w-full gap-x-2 py-4 px-3">
           <Icon size={22} />
 
           {label}
