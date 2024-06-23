@@ -7,7 +7,9 @@ const FeedLayout = ({ children }: { children: React.ReactNode }) => {
         <Sidebar />
       </div>
 
-      <div className="pt-[70px] md:pl-56 h-full">{children}</div>
+      <div className="pt-[60px] md:pl-56 h-full">
+        <div className="px-2 md:px-6">{children}</div>
+      </div>
     </div>
   );
 };
