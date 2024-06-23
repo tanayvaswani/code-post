@@ -9,17 +9,36 @@ const ProfilePage = async () => {
   }
 
   return (
-    <div>
-      {user?.firstName} -- {user?.lastName}
-      {user?.primaryEmailAddress?.emailAddress}
-      {user.hasImage && (
-        <Image
-          src={user.imageUrl}
-          alt="profile-image"
-          height={200}
-          width={200}
-        />
-      )}
+    <div className="flex flex-col items-start justify-center">
+      {/* User Info */}
+      <div className="flex items-center gap-2 md:gap-4">
+        {/* Display Picture */}
+        <div className="">
+          {user.hasImage && (
+            <Image
+              className="rounded-full shadow-md p-3"
+              src={user.imageUrl}
+              alt="display-picture"
+              height={150}
+              width={150}
+            />
+          )}
+        </div>
+
+        {/* Name & Other Info */}
+        <div className="flex flex-col items-start gap-2">
+          <h1 className="text-2xl md:text-3xl font-semibold">
+            {user.fullName}
+          </h1>
+
+          <p className="text-zinc-400 font-semibold">
+            {user.primaryEmailAddress?.emailAddress}
+          </p>
+        </div>
+      </div>
+
+      {/* Posts (both public & private) */}
+      <div className="my-16">{/* Map posts array here */}</div>
     </div>
   );
 };
