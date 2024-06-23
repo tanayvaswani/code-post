@@ -1,6 +1,6 @@
 const FeedLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <div>
+    <div className="md:max-w-screen-xl md:mx-auto">
       {/* <Sidebar /> */}
 
       <div>{children}</div>
