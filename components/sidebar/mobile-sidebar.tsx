@@ -3,6 +3,7 @@ import { Menu } from "lucide-react";
 import { Sheet, SheetTrigger, SheetContent } from "@/components/ui/sheet";
 import Sidebar from "./sidebar";
 
+// TODO: Use this logic
 const MobileSidebar = () => {
   return (
     <Sheet>
@@ -18,4 +19,3 @@ const MobileSidebar = () => {
 };
 
 export default MobileSidebar;
-

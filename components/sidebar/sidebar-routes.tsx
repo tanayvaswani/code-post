@@ -1,6 +1,6 @@
 "use client";
 
-import { Home } from "lucide-react";
+import { Home, SearchIcon } from "lucide-react";
 
 import SidebarItem from "./sidebar-item";
 
@@ -10,13 +10,18 @@ export const guestRoutes = [
     label: "Home",
     href: "/",
   },
+  {
+    icon: SearchIcon,
+    label: "Search",
+    href: "/search",
+  },
 ];
 
 const SidebarRoutes = () => {
   const routes = guestRoutes;
 
   return (
-    <div className="flex flex-col w-full gap-y-2 mt-4 mb-8">
+    <div className="flex flex-col w-full gap-y-1 mt-4 mb-8">
       {routes.map((route, index) => (
         <SidebarItem
           key={index}
