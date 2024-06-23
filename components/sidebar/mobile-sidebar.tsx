@@ -11,7 +11,7 @@ const MobileSidebar = () => {
         <Menu />
       </SheetTrigger>
 
-      <SheetContent side={"left"} className="p-0 bg-[#1F1F1F]">
+      <SheetContent side={"left"}>
         <Sidebar />
       </SheetContent>
     </Sheet>
