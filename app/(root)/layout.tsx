@@ -1,9 +1,13 @@
+import Sidebar from "@/components/sidebar/sidebar";
+
 const FeedLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <div className="md:max-w-screen-xl md:mx-auto">
-      {/* <Sidebar /> */}
+    <div className="h-full md:max-w-screen-2xl md:mx-auto">
+      <div className="hidden md:flex h-full w-56 flex-col fixed inset-y-0 z-50">
+        <Sidebar />
+      </div>
 
-      <div>{children}</div>
+      <div className="pt-[70px] md:pl-56 h-full">{children}</div>
     </div>
   );
 };

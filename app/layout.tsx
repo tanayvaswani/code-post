@@ -31,7 +31,7 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
-            <div className="px-6">{children}</div>
+            <div className="px-4 md:px-16 lg:px-24">{children}</div>
           </ThemeProvider>
         </body>
       </html>
