@@ -16,13 +16,12 @@ model Post {
 
   published Boolean  @default(false)
 
-  clerkUserId Int
+  clerkUserId String
 }
 
 model Profile {
   id     Int     @id @default(autoincrement())
   bio    String?
 
-  clerkUserId Int     @unique
+  clerkUserId String     @unique
 }
-
