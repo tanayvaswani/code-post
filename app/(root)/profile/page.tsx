@@ -1,3 +1,4 @@
+import CreatePost from "@/components/create-post";
 import { currentUser, User } from "@clerk/nextjs/server";
 import Image from "next/image";
 
@@ -38,7 +39,10 @@ const ProfilePage = async () => {
       </div>
 
       {/* Posts (both public & private) */}
-      <div className="my-16">{/* Map posts array here */}</div>
+      <div className="my-16">
+        {/* Map posts array here */}
+        <CreatePost />
+      </div>
     </div>
   );
 };

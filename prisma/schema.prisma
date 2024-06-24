@@ -14,7 +14,7 @@ model Post {
   createdAt DateTime @default(now()) @db.Timestamp(6)
   content   String?
 
-  published Boolean  @default(false)
+  published Boolean  @default(true)
 
   clerkUserId String
 }
